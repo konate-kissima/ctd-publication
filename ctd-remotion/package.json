@@ -1,0 +1,24 @@
+{
+  "name": "ctd-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animations à fond transparent pour les vidéos C'est Ton Dû",
+  "scripts": {
+    "studio": "remotion studio",
+    "verifier": "tsc --noEmit",
+    "webm": "node rendre.mjs webm",
+    "prores": "node rendre.mjs prores"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "5.3.1",
+    "@remotion/cli": "4.0.551",
+    "@remotion/fonts": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}
